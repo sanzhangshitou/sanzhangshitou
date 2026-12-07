@@ -110,20 +110,19 @@
 ## 📊 GitHub 数据
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sanzhangshitou&show_icons=true&count_private=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=61DAFB&icon_color=8B5CF6&text_color=C9D1D9#gh-dark-mode-only" alt="GitHub Stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sanzhangshitou&show_icons=true&count_private=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=FFFFFF&title_color=2575FC&icon_color=6A11CB&text_color=24292F#gh-light-mode-only" alt="GitHub Stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanzhangshitou&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=61DAFB&text_color=C9D1D9#gh-dark-mode-only" alt="Top Languages" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanzhangshitou&layout=compact&langs_count=8&hide_border=true&bg_color=FFFFFF&title_color=2575FC&text_color=24292F#gh-light-mode-only" alt="Top Languages" />
+  <img src="https://img.shields.io/github/followers/sanzhangshitou?style=for-the-badge&logo=github&label=Followers&color=2575FC" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/sanzhangshitou?style=for-the-badge&logo=github&label=Stars&color=8B5CF6" alt="Stars" />
+  <img src="https://img.shields.io/github/repos/sanzhangshitou?style=for-the-badge&logo=github&label=Repos&color=06B6D4" alt="Repos" />
+  <img src="https://img.shields.io/github/last-commit/sanzhangshitou/sanzhangshitou?style=for-the-badge&logo=git&label=Last%20Commit&color=22C55E" alt="Last Commit" />
 </p>
 
 <p align="center">
-  <img width="64%" src="https://streak-stats.demolab.com?user=sanzhangshitou&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=2575FC&currStreakLabel=61DAFB#gh-dark-mode-only" alt="GitHub Streak" />
-  <img width="64%" src="https://streak-stats.demolab.com?user=sanzhangshitou&hide_border=true&background=FFFFFF&ring=2575FC&fire=EA580C&currStreakLabel=2575FC#gh-light-mode-only" alt="GitHub Streak" />
+  <img width="72%" src="https://streak-stats.demolab.com?user=sanzhangshitou&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=2575FC&currStreakLabel=61DAFB#gh-dark-mode-only" alt="GitHub Streak" />
+  <img width="72%" src="https://streak-stats.demolab.com?user=sanzhangshitou&hide_border=true&background=FFFFFF&ring=2575FC&fire=EA580C&currStreakLabel=2575FC#gh-light-mode-only" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanzhangshitou&theme=tokyo-night&bg_color=0D1117&color=61DAFB&line=8B5CF6&point=FFFFFF&area=true&hide_border=true#gh-dark-mode-only" alt="Activity Graph" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanzhangshitou&theme=github-light&bg_color=FFFFFF&color=2575FC&line=6A11CB&point=24292F&area=true&hide_border=true#gh-light-mode-only" alt="Activity Graph" />
+  <img width="90%" src="https://ghchart.rshah.org/2575FC/sanzhangshitou" alt="GitHub Contributions" />
 </p>
 
 ## 📫 联系我
